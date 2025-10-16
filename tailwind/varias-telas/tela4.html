@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Tela 4 - Conteúdo Extra</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+  <div class="max-w-md mx-auto bg-white p-6 rounded-lg shadow-md">
+    <h1 class="text-2xl font-bold text-center mb-4">🎉 Dados Enviados!</h1>
+    
+    <!-- Mensagem de confirmação -->
+    <div class="bg-green-100 p-4 rounded-lg mb-4">
+      <p class="text-green-800">Seu formulário foi enviado com sucesso!</p>
+      <!-- Mostrar dados enviados via URL (método GET) -->
+      <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        document.write(`<p class="mt-2"><strong>Nome:</strong> ${urlParams.get('nome') || 'Não informado'}</p>`);
+        document.write(`<p><strong>Email:</strong> ${urlParams.get('email') || 'Não informado'}</p>`);
+      </script>
+    </div>
+
+    <!-- Link para Tela 3 (Iframe) -->
+    <a href="tela3.html" class="block text-center bg-purple-500 text-white p-2 rounded hover:bg-purple-600 mb-2">
+      Ver Vídeo
+    </a>
+
+    <!-- Voltar para Tela 1 -->
+    <a href="index.html" class="block text-center text-blue-500 hover:underline">Voltar</a>
+  </div>
+</body>
+</html>
